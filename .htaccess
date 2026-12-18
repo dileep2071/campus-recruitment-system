@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:app|config|database|scripts|storage)(?:/|$) - [F,L]
+    RewriteRule ^\.env(?:\.|$) - [F,L]
+</IfModule>

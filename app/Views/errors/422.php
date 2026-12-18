@@ -1,0 +1,1 @@
+<div class="error-page"><div class="error-code">422</div><span class="service-icon"><?= icon('info', 30) ?></span><h1>Please review the request.</h1><p><?= e($message ?? 'The workflow rule could not be satisfied.') ?></p><a class="button button-primary" href="<?= e(url(!empty($user) ? Auth::homeRoute($user) : 'home')) ?>">Return to my dashboard</a></div>
